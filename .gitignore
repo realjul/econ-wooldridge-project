@@ -3,3 +3,122 @@ __pycache__/
 *.pyc
 *.sqlite3
 
+# =========================
+# Python / Data / Django project .gitignore
+# =========================
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+*.env
+
+# --- Python cache & compiled files ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- IDE settings ---
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# --- Mac OS system files ---
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# --- Logs & databases ---
+*.log
+*.sqlite3
+db.sqlite3
+
+# --- Jupyter & notebooks ---
+.ipynb_checkpoints/
+*.ipynb_convert/
+.profile_default/
+.ipython/
+.jupyter/
+
+# --- Environment & config files ---
+.env
+*.env.local
+*.ini
+*.cfg
+*.toml
+*.json
+
+# --- Build & distribution ---
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Unit test / coverage reports ---
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# --- Django / Flask specifics ---
+staticfiles/
+media/
+*.pot
+*.mo
+
+# --- Data science / temporary outputs ---
+*.csv
+*.tsv
+*.parquet
+*.xlsx
+*.xls
+*.sav
+*.dta
+*.rdata
+*.rds
+*.feather
+*.h5
+*.pkl
+*.joblib
+*.dat
+*.bak
+
+# --- Notebooks / experiment files ---
+*.nbconvert.ipynb
+outputs/
+results/
+reports/
+
+# --- Docker ---
+*.pid
+*.seed
+*.log
+*.tmp
+*.temp
+docker-compose.override.yml
+
+# --- Other ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
